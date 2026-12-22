@@ -1,0 +1,82 @@
+{
+  "geode": "v6.1.0",
+  "gd": {
+    "win": "2.2091"
+  },
+  "id": "chatgpt.level-transitions",
+  "name": "Level Transitions",
+  "version": "v1.0.0",
+  "developer": "ChatGPT",
+  "description": "Adds customizable visual transitions and a whoosh sound when entering a level.",
+  "resources": {
+    "files": [
+      "resources/sounds/whoosh.wav"
+    ]
+  },
+  "settings": {
+    "section-main": {
+      "type": "title",
+      "name": "Level Transition"
+    },
+    "enabled": {
+      "type": "bool",
+      "name": "Enable transitions",
+      "description": "Play a transition whenever a level starts.",
+      "default": true
+    },
+    "style": {
+      "type": "string",
+      "name": "Transition style",
+      "description": "Choose the effect used when a level opens.",
+      "default": "Zoom",
+      "one-of": [
+        "Fade",
+        "Zoom",
+        "Slide",
+        "Spin",
+        "Glitch",
+        "Flash",
+        "Pixelate",
+        "Random"
+      ]
+    },
+    "duration": {
+      "type": "float",
+      "name": "Transition duration",
+      "description": "How long the transition takes, in seconds.",
+      "default": 0.7,
+      "min": 0.2,
+      "max": 2.0,
+      "control": {
+        "arrows": true,
+        "arrow-step": 0.1,
+        "slider": true,
+        "slider-step": 0.1
+      }
+    },
+    "section-audio": {
+      "type": "title",
+      "name": "Audio"
+    },
+    "whoosh-enabled": {
+      "type": "bool",
+      "name": "Play whoosh sound",
+      "description": "Play the included whoosh sound when the transition starts.",
+      "default": true
+    },
+    "whoosh-volume": {
+      "type": "float",
+      "name": "Whoosh volume",
+      "description": "Volume of the transition sound.",
+      "default": 0.75,
+      "min": 0.0,
+      "max": 1.0,
+      "control": {
+        "arrows": true,
+        "arrow-step": 0.05,
+        "slider": true,
+        "slider-step": 0.05
+      }
+    }
+  }
+}
